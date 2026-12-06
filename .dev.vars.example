@@ -1,0 +1,2 @@
+# Dashboard password (min 12 characters). Generate: openssl rand -base64 18
+ADMIN_PASSWORD=
